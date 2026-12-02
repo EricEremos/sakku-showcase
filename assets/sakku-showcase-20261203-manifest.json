@@ -1,0 +1,38 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "Sakku at e15cc3e (23 Nov 2026): the project's own iPhone and iPad simulator captures (docs/promo/img) with sample albums",
+ "files": {
+  "sakku-feature-1-20261203.png": {
+   "bytes": 552683,
+   "sha256": "c88443fd2e26292177f80b7f8f35adbd82fd80be47138fa6d91cad79830b0529"
+  },
+  "sakku-feature-2-20261203.png": {
+   "bytes": 529719,
+   "sha256": "7b8947d83ff1e382810b59ab4b46e88ff8dba57f030014a0d76fbf2eb383b1e9"
+  },
+  "sakku-feature-3-20261203.png": {
+   "bytes": 479145,
+   "sha256": "e214667ccb564697b09a7c53b4c8ca8f9841cceff7ed759d7817199b0be13817"
+  },
+  "sakku-film-20261203-9x16.mp4": {
+   "bytes": 8707964,
+   "sha256": "28eb981e583ea2a390c0d72a7eae840f8e566968839de6f2f07e0de2c27e3355"
+  },
+  "sakku-film-20261203.mp4": {
+   "bytes": 8371666,
+   "sha256": "42af84eefa46def41b5c1ba7faa51c019258a19a59a015063e23288845631625"
+  },
+  "sakku-hero-20261203.png": {
+   "bytes": 275873,
+   "sha256": "cfddff9d5c0d8396a3633fb86d23f6505a368557e3a13177b086e0b92b240354"
+  },
+  "sakku-poster-20261203.png": {
+   "bytes": 480192,
+   "sha256": "9601a9ada6420b2062dfd4b3b4f6042e799bea272a7b84c48346b11b68701c1f"
+  },
+  "sakku-teaser-20261203.gif": {
+   "bytes": 1964475,
+   "sha256": "2f7c5f4f00859bbd9ccf11eb8465ca1296497c520a85a8ff80fa5ae1e23f2f65"
+  }
+ }
+}
