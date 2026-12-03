@@ -2,7 +2,7 @@
 
 <p align="center"><b>하루의 조각을 엮는 책. A paper album on iPhone and iPad for the pieces of a day:<br>photos laid like prints, washi tape, stickers, pens and a line in your own hand.</b></p>
 
-<p align="center"><a href="assets/sakku-film-20261203.mp4">▶ Watch the 21-second film</a> · <a href="assets/sakku-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/sakku-poster-20261203.png">Poster</a> · <a href="#development-status">Development status</a></p>
+<p align="center"><a href="assets/sakku-film-20261203.mp4">▶ Watch the 21-second film</a> · <a href="assets/sakku-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/sakku-poster-20261203.png">Poster</a> · <a href="#availability">Availability</a></p>
 
 <p align="center"><a href="assets/sakku-film-20261203.mp4"><img src="assets/sakku-teaser-20261203.gif" width="100%" alt="Six seconds of the film: the scissors trace around a sleeping cat in a photo, and it becomes a sticker with an outline and a soft shadow."></a></p>
 
@@ -24,9 +24,9 @@ Keepsakes go where you put them: photos like prints, washi tape, ribbons, sticke
 
 Trace around anything in a photo with the scissors and it becomes a sticker, with its own outline and shadow, ready for any page.
 
-## Development status
+## Availability
 
-Sakku (a working name) is in development for iPhone and iPad. Albums and photos stay on the device; export, accounts and a public release are future work. The source code is private.
+Sakku (a working name) is in development for iPhone and iPad. Albums and photos stay on the device; export, accounts and a public release are future work.
 
 <details>
 <summary>About the film and the pictures</summary>
