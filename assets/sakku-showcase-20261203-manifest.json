@@ -15,12 +15,12 @@
    "sha256": "e214667ccb564697b09a7c53b4c8ca8f9841cceff7ed759d7817199b0be13817"
   },
   "sakku-film-20261203-9x16.mp4": {
-   "bytes": 8814062,
-   "sha256": "3ff3325f8422a02b7da7e4633d733af17792e47b35b3649498f2a980e2762520"
+   "bytes": 8686616,
+   "sha256": "ed9bc2dbcd3d51f8d6faa8e379e580f0a5ddc156688d5bbb5a090d359708bc38"
   },
   "sakku-film-20261203.mp4": {
-   "bytes": 8471050,
-   "sha256": "36c1b59c8167867b9dbbc4cc97bf348c036cb94938f51321508f927f850d0a89"
+   "bytes": 8222708,
+   "sha256": "5ddc66cbdd2c5a9c352e4a964ff6014bc5a4b65eeec5908996be98d0983a8ff7"
   },
   "sakku-hero-20261203.png": {
    "bytes": 275873,
@@ -31,8 +31,8 @@
    "sha256": "9601a9ada6420b2062dfd4b3b4f6042e799bea272a7b84c48346b11b68701c1f"
   },
   "sakku-teaser-20261203.gif": {
-   "bytes": 2024314,
-   "sha256": "4781ae9a84d4482ee4e43149869669f704c21ec566c463d10661abd1574f357b"
+   "bytes": 1971426,
+   "sha256": "0af895bddf880637ee5e412776f9717a5c3dd87aaccfbbde400c37909ea5faca"
   }
  }
 }
